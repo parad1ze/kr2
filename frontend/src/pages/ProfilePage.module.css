@@ -1,0 +1,123 @@
+.page {
+  max-width: 560px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.title {
+  font-size: 28px;
+  margin-bottom: 4px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.avatarBlock {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.avatar {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: rgba(232, 255, 71, 0.1);
+  border: 2px solid rgba(232, 255, 71, 0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Syne', sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+  color: var(--accent);
+  text-transform: uppercase;
+  flex-shrink: 0;
+}
+
+.fullName {
+  font-family: 'Syne', sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+  margin-bottom: 2px;
+}
+
+.emailLine {
+  font-size: 13px;
+  color: var(--text-muted);
+  margin-bottom: 6px;
+}
+
+.divider {
+  height: 1px;
+  background: var(--border);
+}
+
+.fields {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.field {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.field:last-child {
+  border-bottom: none;
+}
+
+.fieldLabel {
+  font-size: 13px;
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+.fieldValue {
+  font-size: 14px;
+  color: var(--text);
+}
+
+.roleCard {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.roleTitle {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.permissions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.perm {
+  font-size: 13px;
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 1px solid;
+}
+
+.permOn {
+  background: rgba(71, 255, 154, 0.07);
+  color: var(--success);
+  border-color: rgba(71, 255, 154, 0.2);
+}
+
+.permOff {
+  background: rgba(255, 85, 85, 0.05);
+  color: var(--text-muted);
+  border-color: var(--border);
+}
